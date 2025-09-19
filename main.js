@@ -48,8 +48,7 @@ const swiper = new Swiper('.swiper', {
   autoplay: {
     delay: 3000,
     disableOnInteraction: true,
-    pauseOnMouseEnter: true,
-    waitForTransition: true
+    pauseOnMouseEnter: true
   },
 
   // If we need pagination
