@@ -1,0 +1,214 @@
+.about {
+    width: 100%;
+}
+
+.about .about-text-block {
+    max-width: 70%;
+    margin-bottom: 2.5rem;
+}
+
+.about .text {
+    font-size: 1rem;
+    line-height: 2rem;
+    font-size: 1rem;
+    font-family: Montserrat;
+}
+
+.about .about-text-block .about__title {
+    font-size: 3rem;
+    font-family: Montserrat;
+    margin-bottom: 1.5rem;
+}
+
+.about .about-container {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 3.5rem;
+}
+
+.about .about-container .about-image-container {
+    width: 100%;
+    position: relative;
+}
+
+.about .about-container .about-image-container img {
+    height: 100%;
+    border-radius: 2rem;
+    object-fit: cover;
+    user-select: none;
+}
+
+.about .about-container .about-blocks-container .block-img {
+    height: 100%;
+}
+
+.about-container .about-image-container .transparent-block {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    min-height: 35%;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 2rem;
+}
+
+.about-container .about-image-container .transparent-block .transparent__description {
+    width: 60%;
+    color: white;
+    font-size: 1rem;
+    font-family: 'Montserrat Bold';
+    line-height: 2rem;
+    margin-right: auto;
+}
+
+.about-container .about-image-container .transparent-block .transparent__btn {
+    height: 4rem;
+    width: 11rem;
+    padding: 1rem;
+    font-family: 'Montserrat Bold';
+    color: white;
+    background-color: transparent;
+    border: 0.2rem solid var(--btn);
+    border-radius: 1rem;
+    transition: background-color .3s ease;
+    user-select: none;
+}
+
+.about-container .about-image-container .transparent-block .transparent__btn:hover {
+    background-color: var(--btn);
+    border: none;
+}
+
+.about-container .about-image-container .transparent-block .transparent__btn:active {
+    background-color: var(--btn-active);
+    border: none;
+}
+
+.about-container .about-blocks-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.about-container .about-blocks-container .about-blocks__block {
+    display: flex;
+    align-items: center;
+    padding: 2.5rem;
+    border: 0.1rem solid #CACACA;
+    border-radius: 2rem;
+    gap: 2.5rem;
+}
+
+.about-container .about-blocks-container .about-blocks__block .block-img {
+    height: auto;
+    user-select: none;
+}
+
+.about-container .about-blocks-container .about-blocks__block .block__description-title {
+    font-size: 1rem;
+    font-family: "Montserrat Bold";
+    margin-bottom: 0.5rem;
+}
+
+@media (max-width: 1400px) {
+    .about-container .about-image-container .transparent-block {
+        height: 40%;
+        transition: height .3s ease;
+    }
+
+    .about-container .about-image-container .transparent-block .transparent__description,
+    .about-container .about-image-container .transparent-block .transparent__btn {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 1200px) {
+    .about .about-container {
+        flex-direction: column;
+    }
+
+    .about-container .about-image-container .transparent-block .transparent__description,
+    .about-container .about-image-container .transparent-block .transparent__btn {
+        font-size: 1rem;
+    }
+
+    .about .about-text-block {
+        max-width: 100%;
+    }
+
+}
+
+
+@media (max-width: 530px) {
+    .about .about-text-block {
+        width: 100%;
+    }
+
+    .about .about-text-block .about__title {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .about .text {
+        font-size: 0.9rem;
+    }
+
+    .about .about-container {
+        flex-direction: column;
+        margin-bottom: 2.5rem;
+    }
+
+    .about-container .about-image-container .transparent-block {
+        position: relative;
+        flex-direction: column;
+        background-color: transparent;
+        padding: 0;
+    }
+
+    .about-container .about-image-container .transparent-block .transparent__description {
+        width: 100%;
+        color: black;
+        font-size: 0.9rem;
+        font-family: Montserrat;
+        margin: 1rem 0;
+    }
+
+    .about-container .about-image-container .transparent-block .transparent__btn {
+        height: 2.5rem;
+        width: 10rem;
+        padding: 0;
+        font-size: 0.8rem;
+        color: var(--btn);
+        align-self: flex-start;
+        border-radius: 0.5rem;
+        font-size: 0.8rem;
+    }
+
+    .about-container .about-image-container .transparent-block .transparent__btn:hover {
+        color: white;
+    }
+
+    .about-container .about-image-container .transparent-block .transparent__btn:active {
+        color: white;
+    }
+
+    .about-container .about-blocks-container .about-blocks__block {
+        flex-direction: column;
+        gap: 1rem;
+        border: none;
+        padding: 0;
+    }
+
+    .about-container .about-blocks-container .about-blocks__block .block-img {
+        max-height: 4rem;
+        align-self: flex-start;
+    }
+
+    .about-container .about-blocks-container .about-blocks__block .block__description-title {
+        font-size: 1.1rem;
+        font-family: 'Montserrat Medium';
+    }
+}

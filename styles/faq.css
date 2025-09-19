@@ -1,0 +1,61 @@
+.faq .faq__title {
+    font-size: 3rem;
+    font-family: Montserrat;
+    margin-bottom: 2rem;
+}
+
+.faq .faq__cards {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 3.5rem;
+}
+
+.faq .faq__cards .faq__card {
+    padding: 3rem;
+    border: 0.1rem solid #CACACA;
+    border-radius: 2rem;
+}
+
+.faq .faq__cards .faq__card .faq-card__title {
+    font-size: 1.5rem;
+    font-family: 'Montserrat Bold';
+    margin-bottom: 1rem;
+}
+
+.faq .faq__cards .faq__card .faq-card__answer {
+    font-size: 1rem;
+    font-family: Montserrat;
+    line-height: 2rem;
+}
+
+@media (max-width: 1024px) {
+    .faq .faq__cards {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 360px) {
+    .faq .faq__title {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .faq .faq__cards {
+        margin-bottom: 2.5rem;
+    }
+
+    .faq .faq__cards .faq__card {
+        padding: 0;
+        border: none;
+    }
+
+    .faq .faq__cards .faq__card .faq-card__title {
+        font-size: 1.1rem;
+        font-family: 'Montserrat Medium';
+        margin-bottom: 0.5rem;
+    }
+
+    .faq .faq__cards .faq__card .faq-card__answer {
+        font-size: 0.8rem;
+    }
+}

@@ -1,0 +1,148 @@
+.stages .stages-title {
+    font-size: 3rem;
+    font-family: Montserrat;
+    margin-bottom: 1.5rem;
+}
+
+.stages .stages-container {
+    display: flex;
+    gap: 2rem;
+    width: 100%;
+    margin-bottom: 3.5rem;
+}
+
+.stages .stages-container .stages__text-block {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.stages .stages-container .stages__text-block .stages__text-title {
+    font-size: 1.5rem;
+    font-family: 'Montserrat Bold';
+    margin-bottom: 1rem;
+}
+
+.stages .stages-container .stages__text-block .stages__description {
+    font-size: 1rem;
+    line-height: 2rem;
+    font-family: Montserrat;
+    max-width: 100%;
+}
+
+.stages .stages-container .stages__text-block .stages__buttons {
+    margin-top: 2rem;
+    align-self: flex-start;
+    user-select: none;
+}
+
+.stages .stages-container .stages__text-block .stages__buttons .stages__btn-more {
+    height: 4rem;
+    width: 11rem;
+    padding: 1rem;
+    margin-right: 2rem;
+    font-family: 'Montserrat Bold';
+    color: white;
+    background-color: var(--btn);
+    border-radius: 1rem;
+    transition: background-color .3s ease;
+}
+
+.stages .stages-container .stages__text-block .stages__buttons .stages__btn-more:hover {
+    background-color: var(--btn-hover);
+}
+
+.stages .stages-container .stages__text-block .stages__buttons .stages__btn-more:active {
+    background-color: var(--btn-active);
+}
+
+.stages .stages-container .stages__text-block .stages__buttons .stages__btn-agreement {
+    height: 4rem;
+    width: 10rem;
+    padding: 1rem;
+    margin-top: 1rem;
+    font-family: 'Montserrat Bold';
+    background-color: white;
+    border-radius: 1rem;
+    border: 2px solid black;
+    transition: all .3s ease;
+}
+
+.stages .stages-container .stages__text-block .stages__buttons .stages__btn-agreement:hover {
+    background-color: var(--agreement-hover);
+    border: none;
+    color: white;
+}
+
+.stages .stages-container .stages__text-block .stages__buttons .stages__btn-agreement:active {
+    background-color: var(--agreement-active);
+    border: none;
+    color: white;
+}
+
+.stages .stages-container .stages-img {
+    flex: 1;
+    width: 100%;
+}
+
+.stages .stages-container .stages-img img {
+    height: 100%;
+    width: 100%;
+    border-radius: 2rem;
+    object-fit: cover;
+    user-select: none;
+}
+
+@media (max-width: 900px) {
+    .stages .stages-container {
+        flex-direction: column-reverse;
+    }
+}
+
+@media (max-width: 530px) {
+    .stages {
+        max-width: 100%;
+    }
+
+    .stages .stages-container {
+        margin-bottom: 2.5rem;
+    }
+
+    .stages .stages-title {
+        font-size: 1.5rem;
+    }
+
+    .stages .stages-container .stages__text-block .stages__text-title {
+        font-size: 1.2rem;
+        font-family: 'Montserrat Medium';
+    }
+
+    .stages .stages-container .stages__text-block .stages__description {
+        font-size: 0.9rem;
+    }
+
+    .stages .stages-container .stages__text-block .stages__buttons {
+        display: flex;
+        gap: 0.5rem;
+        margin-top: 1rem;
+    }
+
+    .stages .stages-container .stages__text-block .stages__buttons .stages__btn-more,
+        .stages .stages-container .stages__text-block .stages__buttons .stages__btn-agreement {
+        max-height: 2.7rem;
+        margin: 0;
+        padding: 0;
+        border-radius: 0.5rem;
+        font-size: 0.8rem;
+    }
+
+    .stages .stages-container .stages__text-block .stages__buttons .stages__btn-more {
+        max-width: 9.5rem;
+    }
+
+    .stages .stages-container .stages__text-block .stages__buttons .stages__btn-agreement {
+        max-width: 8rem;
+        font-family: Montserrat;
+    }
+}

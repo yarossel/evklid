@@ -1,0 +1,148 @@
+nav {
+    position: relative;
+    width: 100%;
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 0.6rem 3rem rgba(0, 0, 0, 0.1);
+    border-radius: 0 0 2rem 2rem;
+    font-family: 'Montserrat SemiBold';
+    user-select: none;
+    height: 4.5rem;
+}
+
+nav .burger-btn {
+    position: absolute;
+    display: none;
+    margin: 0 2rem;
+    z-index: 10;
+    width: 2rem;
+    height: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 0.3rem;
+    cursor: pointer;
+}
+
+nav .burger-btn .bar {
+    display: none;
+    width: 100%;
+    height: 0.3rem;
+    margin-bottom: 0.3rem;
+    border-radius: 0.2rem;
+    background-color: black;
+    transition: all .3s ease;
+}
+
+nav .burger-btn img {
+    max-height: 2rem;
+}
+
+nav .nav-logo {
+    margin-right: auto;
+    margin-left: 2rem;
+}
+
+nav .nav-logo img {
+    min-height: 3rem;
+}
+
+nav .nav-points{
+    display: flex;
+    gap: 5rem;
+    align-items: center;
+}
+
+.nav-points a {
+    font-size: 1rem;
+    font-weight: 550;
+    color: var(--nav-text);
+}
+
+.nav-points a:hover {
+    border-bottom: 0.2rem solid var(--btn);
+}
+
+.nav-points a:active {
+    border-bottom: 0.2rem solid var(--btn-active);
+    color: var(--btn-active);
+}
+
+nav .nav-search {
+    margin: 0 4.5rem;
+    color: black;
+    transition: color .2s ease;
+}
+
+nav .nav-search:hover {
+    color: var(--btn-hover);
+}
+
+@media (max-width: 1024px) {
+    nav {
+        justify-content: space-between;
+        padding: 0;
+    }
+
+    nav .nav-logo img {
+        max-height: 2rem;
+    }
+
+    nav .nav-points {
+        position: fixed;
+        top: 0;
+        left: 0;
+        transform: translateX(-150%);
+        height: 100vh;
+        min-width: 30%;
+        gap: 1rem;
+        margin: 0;
+        padding: 5rem 2rem;
+        flex-direction: column;
+        align-items: start;
+        transition: transform .5s ease;
+        background-color: white;
+        z-index: 2;
+    }
+    
+    nav .nav-search {
+        margin: 0 3rem;
+    }
+
+    nav .burger-btn, nav .burger-btn .bar {
+        display: block;
+    }
+
+    nav .nav-logo {
+        margin-left: 40%;
+    }
+
+    nav.active .nav-points {
+        z-index: 5;
+        transform: translateX(0);
+    }
+
+    nav.active .burger-btn {
+        position: fixed;
+        margin-left: 2rem;
+    }
+
+    nav.active .burger-btn .bar.one {
+        transform: translateY(0.6rem) rotate(45deg);
+    } 
+
+    nav.active .burger-btn .bar.two {
+        opacity: 0;
+    }
+
+    nav.active .burger-btn .bar.three {
+        transform: translateY(-0.6rem) rotate(-45deg);
+    }
+}
+
+@media (max-width: 600px) {
+    nav .nav-logo img {
+        max-height: 1rem;
+    }
+}
